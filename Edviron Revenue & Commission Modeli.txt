@@ -1,0 +1,12 @@
+Edviron Revenue & Commission Modeling – Explanation Note:
+
+1.Data Cleaning: Standardized numeric columns and converted mixed date formats.
+• 2. ERP Revenue = Partner Pricing (absolute INR).
+• 3. Edviron Gross Revenue = Merchant Pricing (absolute INR).
+• 4. Gateway Fees inferred from Edviron Buying cost.
+• 5. Edviron Net Revenue = Merchant Fee – Partner Fee – Buying Cost.
+• 6. Net Settlement = Transaction Amount – Merchant Fee.
+• 7. Pending Exposure based on non-success transaction status.
+• 8. All summaries built dynamically using aggregations (Power BI ready).
+• 9. Dashboard KPIs to include GMV, ERP Revenue, Edviron Net/Gross, Pending Exposure,
+Unique Users, Frequency
